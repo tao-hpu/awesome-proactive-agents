@@ -132,6 +132,7 @@ The least standardized layer, and (per the thesis of this list) the one that gat
 | [ProactiveVideoQA](https://arxiv.org/abs/2507.09313) | arXiv 2025.07 | **PAUC**: a published, human-validated metric for response *timing dynamics* (not just content). Its opening: no cost term |
 | [EgoProactive / Pro²Bench](https://arxiv.org/abs/2606.04970) | arXiv 2026.06 (Meta) | Out-of-Plan annotations make *leaving the script* a first-class, recoverable event; unifies five benchmarks under one proactive-guidance schema |
 | [Precision Proactivity](https://arxiv.org/abs/2505.10742) | arXiv 2025.05 | 1,178 observations of real professional work: **AI-initiated task switching is the strongest predictor of performance decline**, the empirical price tag the LLM-era cost term was missing |
+| [IVG-Bench](https://arxiv.org/abs/2611.08286) | ICLR 2027 | A simulated user performs cooking, household, and mobile-UI tasks while the assistant watches and converses; scores whether help lands in time, whether the user's mistakes are caught, and overall interaction quality, so intervention is judged inside a running multi-turn task rather than on clips |
 
 ### Surveys
 
