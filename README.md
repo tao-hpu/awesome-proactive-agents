@@ -96,6 +96,7 @@ The core of the field, and the layer with the deepest history. Two lineages that
 | Work | Venue / Date | Capability |
 |---|---|---|
 | [UI-TARS-2](https://arxiv.org/abs/2509.02544) | arXiv 2025.09 (ByteDance Seed) | Multi-turn RL GUI agent: data flywheel + hybrid environment (GUI + file system + terminal) + unified sandbox; OSWorld 47.5, AndroidWorld 73.3. Proves multi-turn RL works *when reward has ground truth (task completion)* |
+| [TickCUA](https://arxiv.org/abs/2612.44286) | arXiv 2026.12 | Given a standing command, a 0.2M-parameter policy watches a job list, waits for buttons to unlock and clicks the job identified by an earlier alert. |
 | [Seed1.5-VL](https://arxiv.org/abs/2505.07062) | arXiv 2025.05 (ByteDance Seed) | 532M vision encoder + 20B-active MoE; SOTA on 38/60 public benchmarks incl. GUI/agent tasks |
 | [Depth Anything 3](https://arxiv.org/abs/2511.10647) | arXiv 2025.11 (ByteDance Seed) | Any-view geometry from a single plain transformer with a depth-ray target; surpasses VGGT on pose + geometry. Spatial grounding for physical-world intervention |
 | [Full-Duplex-Bench](https://arxiv.org/abs/2503.04721) | ASRU 2025 | Millisecond-scale when-to-speak from the speech community: pause handling, turn-taking, **backchanneling**, barge-in. Backchanneling is the missing *graduated* action: intervention is not binary (silence / full interruption) but a menu of escalating costs |
@@ -181,6 +182,7 @@ The asymmetry that makes this hard: negative signals are cheap and abundant (eve
 | VisionClaw 2026 | always-on egocentric | none (user-initiated; proactivity = future work) | open-world glasses | n/a |
 | SIAgent 2026 | eye–hand | intent recognition (understand, not when-to-act) | VR tasks | 60+ task suite |
 | UI-TARS-2 2025 | GUI state | task-completion reward (ground truth exists) | GUI/OS, closed | OSWorld etc. |
+| TickCUA 2026 | RGB screen stream | wait or click under a fixed command | job list, closed | reverse the alerts, require both first clicks to be correct within 600 ms of button enablement |
 | PRISM 2026 | event streams | calibrated P(accept) vs asymmetric-cost threshold | desktop tasks | ProactiveBench |
 
 Reading the table by column: signals are getting richer, actors are getting stronger, but the **decision column still splits into "rules without cost terms" and "cost models without modern actors"**. PRISM is the first visible bridge, and it prices only false alarms, in a desktop setting. The eval column still has no shared benchmark for timing quality in open-world scenarios (EgoSocial comes closest, for the social slice).
